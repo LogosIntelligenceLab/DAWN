@@ -15,7 +15,7 @@ window.DAWN_CONFIG = {
     { id: '2', name: 'Shanghai Innovation Institute' },
     { id: '3', name: 'University of Surrey' },
   ],
-  paperUrl: 'assets/DAWN.pdf?v=20261027',
+  paperUrl: 'assets/DAWN.pdf?v=136bea20577f',
   codeUrl: '',
   contactEmail: '',
 };
