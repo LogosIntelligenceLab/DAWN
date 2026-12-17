@@ -10,8 +10,8 @@
   <meta property="og:type" content="website">
   <title>DAWN | Worlds Teach, Actions Execute</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css?v=20261027">
-  <script src="site-config.js?v=136bea20577f" defer></script>
+  <link rel="stylesheet" href="styles.css?v=2612.23828">
+  <script src="site-config.js?v=2612.23828" defer></script>
   <script src="app.js?v=20261021-4" defer></script>
   <link rel="canonical" href="https://logosintelligencelab.github.io/DAWN/">
 </head>
@@ -25,7 +25,7 @@
     <section class="paper-header content-width" aria-labelledby="paper-title">
       <h1 id="paper-title"><span class="title-main"><span class="title-name">DAWN</span>: Worlds Teach, Actions Execute</span><span class="title-subline">Decoupled World-to-Action Distillation<br class="title-break"> for Robot Manipulation</span></h1>
       <div class="authors" id="authors"></div><div class="affiliations" id="affiliations"></div>
-      <div class="paper-links"><a class="resource-link" href="assets/DAWN.pdf?v=136bea20577f" target="_blank" rel="noopener" aria-label="Read the DAWN paper (PDF)">Paper <span aria-hidden="true">↗</span></a></div>
+      <div class="paper-links"><a class="resource-link" href="https://arxiv.org/abs/2612.23828" target="_blank" rel="noopener" aria-label="Read the DAWN paper on arXiv">Paper <span aria-hidden="true">↗</span></a></div>
       <figure class="overview-film">
         <div class="platform-tabs" role="tablist" aria-label="Robot platform"><button type="button" role="tab" id="platform-ur5e" aria-controls="overview-ur5e" aria-selected="true" tabindex="0">Dual-arm UR5e</button><button type="button" role="tab" id="platform-arx" aria-controls="overview-arx" aria-selected="false" tabindex="-1">Dual-arm ARX ACONE</button></div>
         <div id="overview-ur5e" class="platform-panel" role="tabpanel" aria-labelledby="platform-ur5e"><div class="overview-frame"><video id="hero-video" class="overview-video" src="assets/videos/overview-ur5e.mp4" poster="assets/images/overview-ur5e.jpg" autoplay loop muted playsinline preload="metadata" aria-label="Four UR5e tasks in a two-by-two overview"></video><button class="overview-toggle" type="button" aria-label="Pause overview video">Pause</button></div></div>
@@ -82,6 +82,18 @@
       <div class="real-results"><div class="real-result-intro"><h3>Real-world comparison</h3><p>Six tasks, evaluated over 20 trials each. All methods use 300 demonstrations per task.</p></div><div class="table-scroll"><table class="comparison-table real-table"><caption class="sr-only">Real-world success counts out of twenty trials</caption><thead><tr><th scope="col">Task</th><th scope="col">GR00T N1.5</th><th scope="col">VPP</th><th scope="col">DAWN</th></tr></thead><tbody><tr><th scope="row">Insert drill</th><td>10/20</td><td>6/20</td><td><strong>11/20</strong></td></tr><tr><th scope="row">Hang towel</th><td>13/20</td><td>8/20</td><td><strong>15/20</strong></td></tr><tr><th scope="row">Chain & close box</th><td><strong>16/20</strong></td><td>10/20</td><td><strong>16/20</strong></td></tr><tr><th scope="row">Fold cloth</th><td><strong>14/20</strong></td><td>7/20</td><td>13/20</td></tr><tr><th scope="row">Fold towel</th><td>11/20</td><td>5/20</td><td><strong>14/20</strong></td></tr><tr><th scope="row">Stack blocks</th><td><strong>18/20</strong></td><td>15/20</td><td><strong>18/20</strong></td></tr><tr class="highlight"><th scope="row">Average success</th><td>68.3%</td><td>42.5%</td><td><strong>72.5%</strong></td></tr></tbody></table></div></div>
       <div class="ablation-row"><div><h3>Real-world ablation</h3><p>Stack the Blocks: 300 demonstrations and 20 trials with blocks placed at extreme positions.</p></div><div class="ablation-values"><div><strong>8<span>/20</span></strong><p>Without world-model<br>distillation</p></div><div><strong>15<span>/20</span></strong><p>Without<br>disentanglement</p></div><div class="accent"><strong>18<span>/20</span></strong><p>Full<br>DAWN</p></div></div></div>
 </section>
+    <section id="bibtex" class="section content-width" aria-labelledby="bibtex-title">
+      <h2 id="bibtex-title">BibTeX</h2>
+      <pre class="citation"><code>@misc{li2026worldsteachactionsexecute,
+  title={Worlds Teach, Actions Execute: Decoupled World-to-Action Distillation for Robot Manipulation},
+  author={Yajie Li and Bozhou Zhang and Chun Gu and Xiaofei Wei and Nan Song and Xiatian Zhu and Li Zhang},
+  year={2026},
+  eprint={2612.23828},
+  archivePrefix={arXiv},
+  primaryClass={cs.RO},
+  url={https://arxiv.org/abs/2612.23828},
+}</code></pre>
+    </section>
   </main>
   <footer class="content-width"><a class="wordmark" href="#">DAWN</a><span>Decoupled Action from World kNowledge</span><a href="#">Back to top ↑</a></footer>
 </body>
