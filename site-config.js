@@ -16,6 +16,6 @@ window.DAWN_CONFIG = {
     { id: '3', name: 'University of Surrey' },
   ],
   paperUrl: 'https://arxiv.org/abs/2612.23828',
-  codeUrl: '',
+  codeUrl: 'https://github.com/LogosIntelligenceLab/DAWN/tree/main',
   contactEmail: '',
 };
