@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dawn-icra-sim"
+description = "DAWN simulation policies and RobotLTX world action models"
+version = "0.2.0"
+readme = "README.md"
+requires-python = ">=3.10"
+
+[project.urls]
+Paper = "https://arxiv.org/abs/2612.23828"
+Project = "https://logosintelligencelab.github.io/DAWN/"
+
+[tool.setuptools.packages.find]
+include = ["starVLA*", "wam*", "deployment*"]

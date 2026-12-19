@@ -1,0 +1,104 @@
+framework:
+  video_model:
+    pretrained_model_name_or_path: null
+    n_prev: 1
+    num_frames: 24
+    fps: 24
+    num_inference_steps: 50
+    do_classifier_free_guidance: true
+    caption_dropout_p: 0.06
+    use_color_jitter: true
+    guidance_scale: 3.0
+    noise_seed: 42
+    noise_to_condition_frames: 0.1
+
+    flow_weighting_scheme: none
+    flow_logit_mean: 0.0
+    flow_logit_std: 1.0
+    flow_mode_scale: 1.29
+    repeated_diffusion_steps: 1
+
+    diffusion_model:
+      model_path: null
+      config:
+        activation_fn: gelu-approximate
+        attention_bias: true
+        attention_head_dim: 64
+        attention_out_bias: true
+        caption_channels: 4096
+        cross_attention_dim: 2048
+        in_channels: 128
+        norm_elementwise_affine: false
+        norm_eps: 1.0e-6
+        num_attention_heads: 32
+        num_layers: 28
+        out_channels: 128
+        patch_size: 1
+        patch_size_t: 1
+        qk_norm: rms_norm_across_heads
+        cross_view_attn: true
+    scheduler:
+        base_image_seq_len: 1024
+        base_shift: 0.95
+        max_image_seq_len: 4096
+        max_shift: 2.05
+        shift_terminal: 0.1
+        use_dynamic_shifting: true
+
+        invert_sigmas: false
+        num_train_timesteps: 1000
+        shift: 1.0
+        use_beta_sigmas: false
+        use_exponential_sigmas: false
+        use_karras_sigmas: false
+  action_model:
+    model_path: null
+    max_num_embodiments: 200
+    action_model_type: DiT-B
+    hidden_size: 1024
+    add_pos_embed: True
+    max_delay: -1
+    uniform_delay: false
+    transition_smooth_weight: 0.0
+    smooth_weight: 0.0
+    max_seq_len: 1024
+    action_dim: 100
+    state_dim: 100
+    goal_dim: 10
+    action_horizon: 16
+    repeated_diffusion_steps: 1
+    noise_beta_alpha: 1.5
+    noise_beta_beta: 1.0
+    noise_s: 0.999
+    num_timestep_buckets: 1000
+    num_inference_timesteps: 4
+    num_target_vision_tokens: 32
+    diffusion_model_cfg:
+      input_embedding_dim: 512
+      attention_head_dim: 32
+      num_attention_heads: 16
+      num_layers: 16
+      cross_attention_dim: 2048
+      output_dim: 1024
+      dropout: 0.2
+      final_dropout: true
+      interleave_self_attention: true
+      only_self_attention: false
+      norm_type: "ada_norm"
+      positional_embeddings: null
+
+  reduce_in_full_precision: true
+  layer_qformer:
+    qformer_start_layer: 0
+    qformer_end_layer: 28
+    num_query_tokens: 64
+    input_dim: 2056
+    ouptput_dim: 512
+
+
+datasets:
+  vla_data:
+    image_size: [256, 256]
+    use_future_frames: true
+trainer:
+  knowledge_isolation: false
